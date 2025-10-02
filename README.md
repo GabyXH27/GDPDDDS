@@ -5,6 +5,7 @@ Objetivo del sprint: El objetivo de este sprint es poder elaborar de manera crea
 Para el Sprint de 1 semana, lo que haria es lo siguiente
 
 +------------------------------------------+
+
 | ID  |       Tareas                       |
 --------------------------------------------
 | 1   |  Diseño de registro del Usuario    |
