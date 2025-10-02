@@ -15,6 +15,7 @@ Para el Sprint de 1 semana, lo que haria es lo siguiente
 | 3   |  Diseño de la Interfaz Principal   |
 --------------------------------------------
 | 4   |  Conexion a Base de datos          |
+
 +------------------------------------------+
 
 
